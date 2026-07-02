@@ -235,4 +235,4 @@ Department of IT and Cognitive Systems.
 
 ---
 
-*Built with ❤️ using Python, Flask, and Scikit-learn*
+*Built with using Python, Flask, and Scikit-learn*
