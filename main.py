@@ -436,7 +436,7 @@ footer span{color:var(--green)}
   <h1>Sustainable Agriculture<br><span>Predictive Analysis</span> Using ML</h1>
   <div class="header-meta">
     <div><strong>Author</strong> Rathesh .R (25mct040)</div>
-    <div><strong>Guide</strong> Ms B Deepa</div>
+    <div><strong>Guide</strong> Mrs B Deepa</div>
     <div><strong>Dept</strong> IT and Cognitive System</div>
     <div><strong>Class</strong> II MSc CT</div>
     <div><strong>Role</strong> Python Developer Intern</div>
@@ -795,7 +795,7 @@ footer span{color:var(--green)}
         <h3>Academic Details</h3>
         <ul>
           <li><strong style="color:var(--lime)">Author</strong> – Rathesh .R (25mct040)</li>
-          <li><strong style="color:var(--lime)">Guide</strong> – Ms B Deepa</li>
+          <li><strong style="color:var(--lime)">Guide</strong> – Mrs B Deepa</li>
           <li><strong style="color:var(--lime)">Department</strong> – IT and Cognitive System</li>
           <li><strong style="color:var(--lime)">Class</strong> – II MSc CT</li>
           <li><strong style="color:var(--lime)">Role</strong> – Python Developer Intern</li>
@@ -1027,7 +1027,7 @@ def print_summary():
     print("  SUSTAINABLE AGRICULTURE - ML PREDICTIVE ANALYSIS")
     print("=" * 58)
     print("  Author : Rathesh .R (25mct040)")
-    print("  Guide  : Ms B Deepa")
+    print("  Guide  : Mts B Deepa")
     print("  Dept   : IT and Cognitive System")
     print("  Class  : II MSc CT")
     print("  Role   : Python Developer Intern")
